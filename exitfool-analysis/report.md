@@ -28,8 +28,8 @@
 The metadata strongly indicates the image was **edited** using both **Adobe Premiere Pro** and **GIMP**, with a detailed edit history preserved. No GPS data exists, and the file type is JPEG despite having a `.png` name, which is another sign of conversion or manipulation. This is **not an original camera photo**.
 
 ## 🖼️ Screenshots
-![alt text](image1.jpg)
-![alt text](image2.jpg)
-![alt text](image3.jpg)
-![alt text](image4.jpg)
-![alt text](image5.jpg)
+![alt text](screenshots/image1.jpg)
+![alt text](screenshots/image2.jpg)
+![alt text](screenshots/image3.jpg)
+![alt text](screenshots/image4.jpg)
+![alt text](screenshots/image5.jpg)
